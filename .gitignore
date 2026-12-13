@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+*.tmp
+*.temp
